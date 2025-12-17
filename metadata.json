@@ -1,0 +1,7 @@
+{
+  "name": "Omega Coder Interface",
+  "description": "A high-performance, multimodal AI coding assistant featuring voice, image, and file inputs with a persistent history log.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
